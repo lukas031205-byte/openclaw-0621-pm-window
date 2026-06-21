@@ -1,0 +1,2324 @@
+[
+  {
+    "score": 11,
+    "id": "2606.15591",
+    "title": "Agentic Retrieval and Reinforcement Learned Equation Chains: A Controlled Generation Framework for Complex and Novel Physics Word Problems",
+    "authors": [
+      "Tirthankar Mittra"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Multiagent Systems (cs.MA)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "reinforcement",
+      "agentic",
+      "retrieval",
+      "framework"
+    ]
+  },
+  {
+    "score": 10,
+    "id": "2606.16307",
+    "title": "State-Grounded Multi-Agent Synthetic Data Generation for Tool-Augmented LLMs",
+    "authors": [
+      "Rahul Khedar",
+      "Eshita",
+      "Sneha Teja Sree Reddy Thondapu",
+      "Mayank Malhotra",
+      "Arup Das"
+    ],
+    "n_authors_total": 13,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "9 pages, 5 figures, 6 tables, 1 algorithm",
+    "matched_kw": [
+      "agent",
+      "tool",
+      "llm",
+      "multi-agent"
+    ]
+  },
+  {
+    "score": 9,
+    "id": "2606.15107",
+    "title": "Towards Verifiable Agentic Data Science: Solving Irregular TSQA Via Tool-Grounded Reasoning",
+    "authors": [
+      "Sanhorn Chen",
+      "Xiaoyang Chen",
+      "Boyu Liu",
+      "Roy Zhao"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "15 pages",
+    "matched_kw": [
+      "agent",
+      "tool",
+      "reasoning",
+      "agentic"
+    ]
+  },
+  {
+    "score": 9,
+    "id": "2606.15862",
+    "title": "RetailBench: Benchmarking long horizon reasoning and coherent decision making of LLM agents in realistic retail environments",
+    "authors": [
+      "Linghua Zhang",
+      "Jun Wang",
+      "Jingtong Wu",
+      "Zhisong Zhang"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "This paper is my paper&#39;s second version [see arXiv:2603.16453v2 ]",
+    "matched_kw": [
+      "agent",
+      "llm",
+      "reasoning",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 9,
+    "id": "2606.15874",
+    "title": "LLM-as-Code Agentic Programming for Agent Harness",
+    "authors": [
+      "Junjia Qi",
+      "Zichuan Fu",
+      "Jingtong Gao",
+      "Wenlin Zhang",
+      "Hanyu Yan"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI) ; Software Engineering (cs.SE)",
+    "comments": "Accepted at the KDD 2026 Workshop on Agentic Software Engineering (AgenticSE)",
+    "matched_kw": [
+      "agent",
+      "llm",
+      "agentic",
+      "code"
+    ]
+  },
+  {
+    "score": 9,
+    "id": "2606.16613",
+    "title": "CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies",
+    "authors": [
+      "Issa Sugiura",
+      "Daichi Hattori",
+      "Kazuo Araragi",
+      "Keita Ogawa",
+      "Shota Onose"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "23 pages, 8 figures",
+    "matched_kw": [
+      "agent",
+      "llm",
+      "multi-agent",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 9,
+    "id": "2606.16987",
+    "title": "Consensus-based Agentic Large Language Model Framework for Harmonized Tariff Schedule Code Classification",
+    "authors": [
+      "Truong Thanh Hung Nguyen",
+      "Khanh Van Quynh Nguyen",
+      "Hoang-Loc Cao",
+      "Tri Duong",
+      "Phuc Ho"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted at the 3rd International Conference of Resilience by Technology and Design (RTD 2026)",
+    "matched_kw": [
+      "agent",
+      "agentic",
+      "code",
+      "framework"
+    ]
+  },
+  {
+    "score": 8,
+    "id": "2606.15077",
+    "title": "Risk-Aware LLM Agents for Geospatial Data Retrieval: Design and Preliminary Adversarial Evaluation",
+    "authors": [
+      "Kyle Gao",
+      "Joel Cumming",
+      "Jonathan Li",
+      "Linlin Xu",
+      "David A. Clausi"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "Accepted for publication in the International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences (ISPRS Archives), ISPRS ",
+    "matched_kw": [
+      "agent",
+      "llm",
+      "retrieval"
+    ]
+  },
+  {
+    "score": 8,
+    "id": "2606.15508",
+    "title": "ToolMenuBench: Benchmarking Tool-Menu Filtering Strategies for Reliable and Efficient LLM Agents",
+    "authors": [
+      "Rahul Suresh Babu",
+      "Laxmipriya Ganesh Iyer"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "tool",
+      "llm",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 8,
+    "id": "2606.16328",
+    "title": "AdaSTORM: Scaling LLM Reasoning on Dynamic Graphs via Adaptive Spatio-Temporal Multi-Agent Collaboration",
+    "authors": [
+      "Bing Hao",
+      "Ruijie Wang",
+      "Haodong Qian",
+      "Yunlong Chu",
+      "Yuhang Liu"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "llm",
+      "reasoning",
+      "multi-agent"
+    ]
+  },
+  {
+    "score": 8,
+    "id": "2606.16478",
+    "title": "Tensor-Coord: Algebraic Decomposition of Joint Plan Tensors for Conflict-Free Multi-Agent LLM Planning",
+    "authors": [
+      "Mudit Rastogi"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "planning",
+      "llm",
+      "multi-agent"
+    ]
+  },
+  {
+    "score": 8,
+    "id": "2606.16774",
+    "title": "OpenClaw-Skill: Collective Skill Tree Search for Agentic Large Language Models",
+    "authors": [
+      "Tianyi Lin",
+      "Chuanyu Sun",
+      "Jingyi Zhang",
+      "Changxu Wei",
+      "Huanjin Yao"
+    ],
+    "n_authors_total": 9,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "13 pages, 2 figures",
+    "matched_kw": [
+      "agent",
+      "skill",
+      "agentic"
+    ]
+  },
+  {
+    "score": 8,
+    "id": "2606.16811",
+    "title": "Scaling LLM Reasoning from Minimal Labels: A Semi-Supervised Framework with a Lightweight Verifier",
+    "authors": [
+      "Keizo Kato",
+      "Chenhui Chu",
+      "Yugo Murawaki",
+      "Sado Kurohashi"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "LREC 2026. Section 3.3 is updated",
+    "matched_kw": [
+      "llm",
+      "reasoning",
+      "framework"
+    ]
+  },
+  {
+    "score": 7,
+    "id": "2606.15766",
+    "title": "Rethinking Scaffolding in LLM Tutors: The Interactional Mismatch Between Benchmarks and Real-World Deployments",
+    "authors": [
+      "Alexandra Neagu",
+      "Jeffrey T. H. Wong",
+      "Marcus Messer",
+      "Rhodri Nelson",
+      "Peter B. Johnson"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Human-Computer Interaction (cs.HC)",
+    "comments": "Pluralistic Alignment Workshop @ ICML 2026, Seoul, South Korea",
+    "matched_kw": [
+      "llm",
+      "rl",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 7,
+    "id": "2606.15994",
+    "title": "Agentic Framework for Deep Learning workload migration via In-Context Learning",
+    "authors": [
+      "Qiyue Liang",
+      "Steven Ingram",
+      "George Vanica",
+      "Andi Gavrilescu",
+      "Newfel Harrat"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "agentic",
+      "framework"
+    ]
+  },
+  {
+    "score": 7,
+    "id": "2606.16364",
+    "title": "Looking Is Not Picking: An Attention-Segment Account of Tool-Selection Failures in LLM Agents",
+    "authors": [
+      "Shiyang Chen"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Cryptography and Security (cs.CR); Software Engineering (cs.SE)",
+    "comments": "13 pages, 1 figure, 15 tables",
+    "matched_kw": [
+      "agent",
+      "tool",
+      "llm"
+    ]
+  },
+  {
+    "score": 7,
+    "id": "2606.16558",
+    "title": "ROSA-RL: Uncertainty-Aware Roundabout Optimized Speed Advisory with Reinforcement Learning",
+    "authors": [
+      "Anna-Lena Schlamp",
+      "Jeremias Gerner",
+      "Klaus Bogenberger",
+      "Werner Huber",
+      "Stefanie Schmidtner"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Robotics (cs.RO); Systems and Control (eess.SY)",
+    "comments": "8 pages, 2 figures, 2 tables. Copyright 2026 IEEE. This is the accepted manuscript for 2026 IEEE International Conference on Intelligent Transportatio",
+    "matched_kw": [
+      "optim",
+      "reinforcement",
+      "rl"
+    ]
+  },
+  {
+    "score": 7,
+    "id": "2606.16769",
+    "title": "Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents",
+    "authors": [
+      "Tianyi Zhang",
+      "Zhonghao Qi"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Preprint. 10 pages, 4 figures",
+    "matched_kw": [
+      "agent",
+      "skill",
+      "llm"
+    ]
+  },
+  {
+    "score": 7,
+    "id": "2606.17459",
+    "title": "Can LLMs Be CEOs? Benchmarking Strategic Resource Reallocation with Multi-Role Agent Simulation",
+    "authors": [
+      "Yuyang Dai",
+      "Xueqing Peng",
+      "Lingfei Qian",
+      "Zhuohan Xie"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "13 pages",
+    "matched_kw": [
+      "agent",
+      "llm",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.15231",
+    "title": "Visual-Seeker: Towards Visual-Native Multimodal Agentic Search via Active Visual Reasoning",
+    "authors": [
+      "Zhengbo Zhang",
+      "Changtao Miao",
+      "Jinbo Su",
+      "Zhaowen Zhou",
+      "Chunxia Zhang"
+    ],
+    "n_authors_total": 13,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "reasoning",
+      "agentic"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.15291",
+    "title": "A Formal Framework for Declarative Agentic AI in Business Process Analysis",
+    "authors": [
+      "Mohammad Azarijafari",
+      "Luisa Mich",
+      "Michele Missikoff"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "agentic",
+      "framework"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.15300",
+    "title": "CODA-BENCH: Can Code Agents Handle Data-Intensive Tasks?",
+    "authors": [
+      "Yuxin Zhang",
+      "Ju Fan",
+      "Meihao Fan",
+      "Shaolei Zhang",
+      "Xiaoyong Du"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "Accepted at ICML 2026. 37 pages, 11 figures. Project page: this https URL Code: this https URL Data: this https URL",
+    "matched_kw": [
+      "agent",
+      "code"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.15504",
+    "title": "Toward Vibe Medicine: A Self-Evolving Multi-Agent Framework for Clinical Decision Support",
+    "authors": [
+      "Qianxue Zhang",
+      "Yiming Ren",
+      "Shihuan Qin",
+      "Xiao Zhang",
+      "Liao Zhang"
+    ],
+    "n_authors_total": 21,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "multi-agent",
+      "framework"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.15579",
+    "title": "Your Agent Has a Genome: Sequence-Level Behavioral Analysis and Runtime Governance of LLM-Powered Autonomous Agents",
+    "authors": [
+      "Sidi Deng"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG); Multiagent Systems (cs.MA); Software Eng",
+    "comments": "16 pages, 15 figures, 12 tables",
+    "matched_kw": [
+      "agent",
+      "llm"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.15684",
+    "title": "Multi-agent Framework for Time-Sensitive Complementary Collaboration in Minecraft",
+    "authors": [
+      "Juheon Yi",
+      "Jinglu Wang",
+      "Xiaoyi Zhang",
+      "Yan Lu"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "multi-agent",
+      "framework"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.16118",
+    "title": "Know Your Limits : On the Faithfulness of LLMs as Solvers and Autoformalizers in Legal Reasoning",
+    "authors": [
+      "Olivia Peiyu Wang",
+      "Sanna Wong-Toropainen",
+      "Daneshvar Amrollahi",
+      "Ryan Bai",
+      "Tashvi Bansal"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Logic in Computer Science (cs.LO",
+    "comments": "10 pages, submitted to COLM 2026 (under review, average score of 6.25 across 4 reviewers) and accepted by the AI4Law workshop at ICML. This is the ver",
+    "matched_kw": [
+      "llm",
+      "reasoning"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.16707",
+    "title": "User as Code: Executable Memory for Personalized Agents",
+    "authors": [
+      "Bojie Li"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "memory",
+      "code"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.16813",
+    "title": "GIST-CMTF: Goal-State Inference for Causal Minimal Tool Filtering in LLM Agents",
+    "authors": [
+      "Rahul Suresh Babu",
+      "Rohit Shukla"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "tool",
+      "llm"
+    ]
+  },
+  {
+    "score": 6,
+    "id": "2606.17648",
+    "title": "From Brewing to Resolution: Tracing the Internal Lifecycle of Code Reasoning in LLMs",
+    "authors": [
+      "Siyue Chen",
+      "Yifu Guo",
+      "Yuquan Lu",
+      "Zishan Xu",
+      "Jiaye Lin"
+    ],
+    "n_authors_total": 12,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "llm",
+      "reasoning",
+      "code"
+    ]
+  },
+  {
+    "score": 5.5,
+    "id": "2606.15367",
+    "title": "S1-DeepResearch: Beyond Search, Toward Real-World Long-Horizon Research Agents",
+    "authors": [
+      "Yao Dong",
+      "Xinglin Xiao",
+      "Liwei Dong",
+      "Xinlong Jin",
+      "Zhengbo Li"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Information Retrieval (cs.IR); M",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "rl"
+    ]
+  },
+  {
+    "score": 5.5,
+    "id": "2606.17209",
+    "title": "Beyond Parallel Sampling: Diverse Query Initialization for Agentic Search",
+    "authors": [
+      "Sidhaarth Murali",
+      "Jo\u00e3o Coelho",
+      "Jingjie Ning",
+      "Jo\u00e3o Magalh\u00e3es",
+      "Bruno Martins"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI) ; Information Retrieval (cs.IR)",
+    "comments": "15 pages, 8 figures; under review at EMNLP 2026",
+    "matched_kw": [
+      "agent",
+      "agentic"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.15363",
+    "title": "APEX: Adaptive Principle EXtraction A Three-Layer Self-Evolution Framework for Production AI Agents",
+    "authors": [
+      "Ya-Chuan Chen",
+      "Tien-Jen Lai",
+      "Hsiang-Wei Hu"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "8 pages, 1 figure, 4 tables. Evaluated on a production 15-node compute fleet with 114 real task traces. Code available at this https URL",
+    "matched_kw": [
+      "agent",
+      "framework"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.15385",
+    "title": "Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds",
+    "authors": [
+      "\u00d6mer Veysel \u00c7a\u011fatan",
+      "Xuandong Zhao"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "28 pages, 16 figures, 13 tables",
+    "matched_kw": [
+      "agent",
+      "rl"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.15573",
+    "title": "QoS-Aware Token Scheduling and Private Data Valuation for Multi-Modal Agentic Networks",
+    "authors": [
+      "Yao Du",
+      "Jing Liu",
+      "Pengfei Xu",
+      "Zehua Wang",
+      "Victor C.M. Leung"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI) ; Cryptography and Security (cs.CR)",
+    "comments": "Accepted to IEEE ICME 2026",
+    "matched_kw": [
+      "agent",
+      "agentic"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.15577",
+    "title": "Large Language Models as Optimizers: A Survey of Direct vs. Tool-Augmented Approaches and Their Performance Frontiers",
+    "authors": [
+      "Roko Peran",
+      "Luka Hobor",
+      "Mihael Kovac",
+      "Mario Brcic"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "6 pages, 1 figure, 2 tables, accepted at 49th ICT and Electronics Convention, MIPRO - this https URL ; Paper ID: #23463",
+    "matched_kw": [
+      "tool",
+      "optim"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.15598",
+    "title": "Integrating Reasoning and Generalization in Text-to-SQL via Self-Enhanced Fine-Tuning",
+    "authors": [
+      "Feng Lyu",
+      "Jinfeng Cen",
+      "Sijing Duan",
+      "Hao Wu",
+      "Shucheng Li"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "14 pages, 13 figures, 7 tables",
+    "matched_kw": [
+      "reasoning",
+      "fine-tun"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.15866",
+    "title": "STRIDE: Strategic Trajectory Reasoning via Discriminative Estimation for Verifiable Reinforcement Learning",
+    "authors": [
+      "Qinjian Zhao",
+      "Zhihao Dou",
+      "Dinggen Zhang",
+      "Xiangyu Li",
+      "Chaoda Song"
+    ],
+    "n_authors_total": 13,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning",
+      "reinforcement"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.16062",
+    "title": "Auditing Reward Hackability in Code RL Training Environments",
+    "authors": [
+      "Shreshth Rajan"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "rl",
+      "code"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.16149",
+    "title": "LiteOdyssey: A Lightweight Reasoning AI Agent for Interpretable Rare-Disease Diagnosis",
+    "authors": [
+      "Minh-Ha Nguyen",
+      "Erica Gray",
+      "Chih-Ting Yang",
+      "Rizwan Hamid",
+      "Lingyao Li"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "21 pages,5 main figures, working version 1",
+    "matched_kw": [
+      "agent",
+      "reasoning"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.16319",
+    "title": "Architectural Wisdom: A Framework for Governing Optimization in AI Systems",
+    "authors": [
+      "Edward Y. Chang"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "17 pages, 2 tables, 2 figures",
+    "matched_kw": [
+      "optim",
+      "framework"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.16337",
+    "title": "Medical Heuristic Learning: An LLM-Driven Framework for Interpretable and Auditable Clinical Decision Rules",
+    "authors": [
+      "Wei Xu",
+      "Ke Yang",
+      "Gang Luo",
+      "Keli Zheng",
+      "Lingyan Hu"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI) ; Human-Computer Interaction (cs.HC); Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "llm",
+      "framework"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.16605",
+    "title": "ARB4WM: An Adversarial Robustness Benchmark for World Models in Continuous Control",
+    "authors": [
+      "Junjian Zhang",
+      "Hao Tan",
+      "Ruonan Li",
+      "Dong Zhu",
+      "Aiping Li"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "24 pages, 10 figures, 5 tables. Source code available at this https URL",
+    "matched_kw": [
+      "rl",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.16649",
+    "title": "The Integrator Advantage: Controlled Agentic AI for Small and Medium-Sized Companies",
+    "authors": [
+      "Christopner Koch",
+      "Joshua A. Wellbrock"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "10 pages, 15 tables",
+    "matched_kw": [
+      "agent",
+      "agentic"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.16723",
+    "title": "AgentFairBench: Do LLM Agents Discriminate When They Act?",
+    "authors": [
+      "Triveni Morla",
+      "Rohith Reddy Bellibaltu",
+      "Manpreet Singh",
+      "Manmeet Singh Kapoor"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Submitted to IEEE Access",
+    "matched_kw": [
+      "agent",
+      "llm"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.17220",
+    "title": "When Rules Learn: A Self-Evolving Agent for Legal Case Retrieval",
+    "authors": [
+      "Mingxu Tao",
+      "Jiawei Hu",
+      "Xian Zhou",
+      "Wenpeng Hu",
+      "Jiajun Cheng"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "To appear in ACL 2026",
+    "matched_kw": [
+      "agent",
+      "retrieval"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.17312",
+    "title": "Quantifying Consistency in LLM Logical Reasoning via Structural Uncertainty",
+    "authors": [
+      "Baishali Chaudhury",
+      "Mengdie Flora Wang",
+      "Hyunji Hayley Park",
+      "Rahul Ghosh",
+      "Sungmin Hong"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Published at ICLR 2026 Workshop on Logical Reasoning of Large Language Models. Accepted as best paper",
+    "matched_kw": [
+      "llm",
+      "reasoning"
+    ]
+  },
+  {
+    "score": 5,
+    "id": "2606.17698",
+    "title": "EComAgentBench: Benchmarking Shopping Agents on Long-Horizon Tasks with Distributed Hidden Intent",
+    "authors": [
+      "Zeyao Du",
+      "Tong Li",
+      "Haibo Zhang"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.15034",
+    "title": "OSGuard: A Benchmark for Safety in Computer-Use Agents",
+    "authors": [
+      "Mina Mohammadmirzaei",
+      "Jeffrey Flanigan"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.15696",
+    "title": "Do LLMs Reliably Identify Correct Information Units in Aphasic Discourse?",
+    "authors": [
+      "Jason M Pittman",
+      "Yesenia Medina-Santos",
+      "Anton Phillips Jr.",
+      "Brielle C. Stark"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Machine Learning (cs.LG)",
+    "comments": "5 tables, 4 figures",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.15797",
+    "title": "Unassigned Agents in Compilation-based Multi-agent Path Finding",
+    "authors": [
+      "Pavel Surynek"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "multi-agent"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.15822",
+    "title": "TrustedARI: Towards Trust-Native Agentic Routing Infrastructure for Agentic AI",
+    "authors": [
+      "Qi Li",
+      "Zhenhua Zou",
+      "Shuo Li",
+      "Mingwei Xu",
+      "Zhuotao Liu"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Cryptography and Security (cs.CR)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "agentic"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.15841",
+    "title": "Heteroskedastic Signals in Budgeted LLM Verification: Structural Heterogeneity Limits Optimization Gains",
+    "authors": [
+      "Jinlong Yang"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "optim",
+      "llm"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.16344",
+    "title": "Whose hotel does the AI recommend? An algorithm audit of reputation signals in LLM-assisted hotel selection",
+    "authors": [
+      "Mirza Samad Ahmed Baig",
+      "Syeda Anshrah Gillani",
+      "Asher Ali"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Computers and Society (cs.CY); M",
+    "comments": "32 Pages",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.16481",
+    "title": "Steering Emotional Dynamics for Art Therapy: Controllable Narrative Script Generation through Hierarchically Guided LLM Agents",
+    "authors": [
+      "Suqing Wang",
+      "Qinghai Miao",
+      "Chao Guo",
+      "Yisheng Lv"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "llm"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.16567",
+    "title": "TNODEV: Toolbox for Neural ODE Verification",
+    "authors": [
+      "Abdelrahman Sayed Sayed",
+      "Pierre-Jean Meyer",
+      "Mohamed Ghazel"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG); Systems and Control (eess.SY); Dynamical",
+    "comments": "29 pages, 7 figures, Under review in TMLR",
+    "matched_kw": [
+      "tool"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.16733",
+    "title": "A First-Principles Derivation of LLM Policy Optimization: From Expected Reward to GRPO and Its Structural Extensions",
+    "authors": [
+      "Jianghan Shen",
+      "Siqi Luo",
+      "Yue Li",
+      "Jiyao Liu",
+      "Wanying Qu"
+    ],
+    "n_authors_total": 12,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "optim",
+      "llm"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.16802",
+    "title": "LabOSBench: Benchmarking Computer Use Agents for Scientific Instrument Control",
+    "authors": [
+      "Anqi Zou",
+      "Han Deng",
+      "Chengyu Zhang",
+      "Junquan Hu",
+      "Yu Wang"
+    ],
+    "n_authors_total": 12,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.16995",
+    "title": "When in Doubt, Plan It Out: Committed Small Language Model Deliberation for Reactive Reinforcement Learning",
+    "authors": [
+      "Nathan Gavenski",
+      "Juarez Monteiro",
+      "Francisco Galuppo",
+      "Adriano Veloso",
+      "Odinaldo Rodrigues"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "LM4Plan Workshop at ICML 2026",
+    "matched_kw": [
+      "reinforcement"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17266",
+    "title": "SkillChain-Gym: A Benchmark for Reskilling-Aware Production-Inventory Control under Disruptions",
+    "authors": [
+      "Carlos Eduardo Sanoja"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Systems and Control (eess.SY)",
+    "comments": "",
+    "matched_kw": [
+      "skill",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17443",
+    "title": "Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems",
+    "authors": [
+      "Xi Chu",
+      "Yupeng Hou"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Computers and Society (cs.CY)",
+    "comments": "16 pages, 4 figures, 11 tables",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17453",
+    "title": "MapSatisfyBench: Benchmarking Satisfaction-Aware Map Agents through Behavior-Grounded Implicit Decision Factors",
+    "authors": [
+      "Lubin Bai",
+      "Mengyu Cao",
+      "Sixue Wang",
+      "Zhongwei Wan",
+      "Yue Pan"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "benchmark"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17454",
+    "title": "Dissecting model behavior through agent trajectories",
+    "authors": [
+      "Gaurav Gupta",
+      "Vatshank Chaturvedi",
+      "Jun Huan",
+      "Anoop Deoras"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "106 pages, 50 Figures, 16 Tables",
+    "matched_kw": [
+      "agent"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17546",
+    "title": "SEAGym: An Evaluation Environment for Self-Evolving LLM Agents",
+    "authors": [
+      "Congjie Zheng",
+      "Chuanyi Xue",
+      "Bin Liang",
+      "Jun Yang",
+      "Changshui Zhang"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent",
+      "llm"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17642",
+    "title": "FinAcumen: Financial Multimodal Reasoning via Self-Evolving Experience Memory Harness",
+    "authors": [
+      "Pianran Guo",
+      "Pengcheng Zhou",
+      "Yucheng Jian",
+      "Shuhua Chen"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "memory",
+      "reasoning"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17735",
+    "title": "Shattering the Autoregressive Curse: Dynamic Epistemic Entropy Orchestrated Erasable Reinforcement Learning for LLMs",
+    "authors": [
+      "Ziliang Wang",
+      "Kang An",
+      "Faqiang Qian",
+      "Jialu Cai",
+      "Cijun Ouyang"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "llm",
+      "reinforcement"
+    ]
+  },
+  {
+    "score": 4,
+    "id": "2606.17856",
+    "title": "FlowRAG: Synergizing Explicit Reasoning via Frequency-Aware Multi-Granularity Graph Flow",
+    "authors": [
+      "Bihao Zhan",
+      "Zongsheng Cao",
+      "Jie Zhou",
+      "Bo Zhang",
+      "Liang He"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning",
+      "rag"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15078",
+    "title": "Cognitive Debt: AI as Intellectual Leverage and the Dynamics of Systemic Fragility",
+    "authors": [
+      "Shuchen Meng"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computer Science and Game Theory (cs.GT); Physics and Society (phy",
+    "comments": "46 pages, 3 figures. Preliminary version; comments welcome",
+    "matched_kw": [
+      "rag"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15179",
+    "title": "CONCORD: Asynchronous Sparse Aggregation for Device-Cloud RAG under Document Isolation",
+    "authors": [
+      "Xuedong Hu",
+      "Zhiqing Tang",
+      "Zhi Yao",
+      "Tian Wang",
+      "Weijia Jia"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "to be published in IEEE ICWS 2026",
+    "matched_kw": [
+      "rag"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15315",
+    "title": "ChatPlanner: A Large Language Model Framework for Personalized Public Transit Routing",
+    "authors": [
+      "Tingting Yang",
+      "Chenhao Xue",
+      "Jun Chen"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Under Review at Transportation Research Part C",
+    "matched_kw": [
+      "framework"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15507",
+    "title": "Frame-Conditioned Moral Computation in LLaMA 3.1-8B-Instruct: A Mechanistic Interpretability Audit of Ethical Reasoning",
+    "authors": [
+      "Ali Dasdan",
+      "Manan Shah",
+      "W. Russell Neuman",
+      "Chad Coleman",
+      "Kund Meghani"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "47 pages, 10 figures",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15673",
+    "title": "Where Did It Go Wrong? Process-Level Evaluation of Web Agents with Semantic State Tracking",
+    "authors": [
+      "Jiwan Chung",
+      "JiHyuk Byun",
+      "Vibhav Vineet",
+      "Seon Joo Kim"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "agent"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15686",
+    "title": "Recurrent Reasoning on Symbolic Puzzles with Sequence Models",
+    "authors": [
+      "Gowrav Mannem",
+      "Chowdhury Marzia Mahjabin",
+      "Jason Chen",
+      "Shivank Garg",
+      "Kevin Zhu"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15782",
+    "title": "Mitigating Visual Hallucinations in Multimodal Systems through Retrieval-Augmented Reliability-Aware Inference",
+    "authors": [
+      "Pratheswaran Hariharan",
+      "Haiping Xu",
+      "Donghui Yan"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computer Vision and Pattern Recognition (cs.CV)",
+    "comments": "28 pages, 9 figures",
+    "matched_kw": [
+      "retrieval"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.15890",
+    "title": "UrbanWell: Benchmarking Multimodal Large Language Models for Spatio-Temporal Urban Wellbeing Analytics",
+    "authors": [
+      "Yanxin Xi",
+      "Xiang Su",
+      "Jie Feng",
+      "Yu Liu",
+      "Sasu Tarkoma"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "accepted by KDD Datasets and Benchmarks Track 2026",
+    "matched_kw": [
+      "benchmark"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16003",
+    "title": "SciText2Eq: Assessing LLMs for Explainable Equation Generation for Scientific Creativity",
+    "authors": [
+      "Yifan Mo",
+      "Xiao Fu",
+      "Yue Su",
+      "Qingyu Meng",
+      "Koen Hindriks"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted by findings of ACL 2026",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16070",
+    "title": "Mind-Studio: Executable World Models with Lookahead Evaluation for Partially Observable Games",
+    "authors": [
+      "Yifei Dong",
+      "Mingen Zheng",
+      "Linquan Wu",
+      "Jeff Z. Pan",
+      "Jiaxin Bai"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "12 pages, 2 figures",
+    "matched_kw": [
+      "rl"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16113",
+    "title": "RecourseBench: A Modular Framework for Reproducible Algorithmic Recourse Evaluation",
+    "authors": [
+      "Zahra Khotanlou",
+      "Hashir Ahmed",
+      "Chenghao Tan",
+      "Ahmed Abdelaal",
+      "Amir-Hossein Karimi"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "framework"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16140",
+    "title": "VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models",
+    "authors": [
+      "Sen Xu",
+      "Shixi Liu",
+      "Wei Wang",
+      "Jixin Min",
+      "Yingwei Dai"
+    ],
+    "n_authors_total": 9,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16152",
+    "title": "The Quality-Utility Paradox: Why High-Reward Data Impairs Small Model Mathematical Reasoning",
+    "authors": [
+      "Haolong Qian",
+      "Xianliang Yang",
+      "Yinuo ma",
+      "Lirong Che",
+      "Feng Lu"
+    ],
+    "n_authors_total": 9,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted at ICML 2026",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16167",
+    "title": "AI Pluralism and the Worlds It Misses",
+    "authors": [
+      "Rashid Mushkani"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "To be presented at the ICML Pluralistic Alignment Workshop",
+    "matched_kw": [
+      "rl"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16206",
+    "title": "Measuring Whether LLM Tutors Teach or Solve: A Diagnostic for Educational Impact",
+    "authors": [
+      "Junyi Yao",
+      "Zihao Zheng",
+      "Baichuan Li"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Computers and Society (cs.CY); H",
+    "comments": "",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16222",
+    "title": "Latent Thought Flow: Efficient Latent Reasoning in Large Language Models",
+    "authors": [
+      "Xiandong Zou",
+      "Jing Huang",
+      "Jianshu Li",
+      "Pan Zhou"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16276",
+    "title": "SpecAlign: Efficient Specification-Grounded Alignment of Large Language Models via Synthetic Data",
+    "authors": [
+      "Wenjie Wang",
+      "Yue Huang",
+      "Zhengqing Yuan",
+      "Han Bao",
+      "Shiyi Du"
+    ],
+    "n_authors_total": 9,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "58 pages",
+    "matched_kw": [
+      "alignment"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16329",
+    "title": "Exploiting Search in Symbolic Numeric Planning with Patterns",
+    "authors": [
+      "Matteo Cardellini",
+      "Enrico Giunchiglia"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Under Review at the Journal of Artificial Intelligence Research",
+    "matched_kw": [
+      "planning"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.16465",
+    "title": "When Agent Automation Becomes Profitable: Quantifying and Insuring Autonomous AI Risk through Trace-Economic Underwriting",
+    "authors": [
+      "Binyan Xu",
+      "Xilin Dai",
+      "Fan Yang",
+      "Kehuan Zhang"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computational Engineering, Finance, and Science (cs.CE)",
+    "comments": "26 pages, 14 figures, 29 tables",
+    "matched_kw": [
+      "agent"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.17339",
+    "title": "SpeechDx: A Multi-Task Benchmark for Clinical Speech AI",
+    "authors": [
+      "Sejal Bhalla",
+      "Larry Kieu",
+      "Aina Merchant",
+      "Eyal de Lara",
+      "Alex Mariakakis"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Sound (cs.SD)",
+    "comments": "",
+    "matched_kw": [
+      "benchmark"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.17405",
+    "title": "Treatment Response Optimized Clinical Decision Support AI System via Digital Twin Simulation",
+    "authors": [
+      "Xinyu Qin",
+      "Anil K. Sood",
+      "Ruiheng Yu",
+      "Sara Corvigno",
+      "Elaine Stur"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted for presentation at the IEEE Engineering in Medicine and Biology Conference (EMBC) 2026",
+    "matched_kw": [
+      "optim"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.17591",
+    "title": "Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning",
+    "authors": [
+      "Yanwei Cui",
+      "Xing Zhang",
+      "Yulong Zhang",
+      "Li Shao",
+      "Xiaofeng Shi"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted to the ICML 2026 RLxF: Reinforcement Learning from World Feedback Workshop, RLxF@ICML 2026, Seoul, South Korea",
+    "matched_kw": [
+      "reinforcement"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.17645",
+    "title": "Beyond Domains: Reusing Web Skills via Transferable Interaction Patterns",
+    "authors": [
+      "Shiqi He",
+      "Yue Cui",
+      "Feijie Wu",
+      "Xinyu Ma",
+      "Jiaheng Lu"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": [
+      "skill"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.17696",
+    "title": "FllumaOne: A Code-Native Multimodal CAD Dataset with Executable Programs and Kernel-Validated Feature Histories",
+    "authors": [
+      "Jizong Zhan"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Graphics (cs.GR)",
+    "comments": "24 pages, 4 figures",
+    "matched_kw": [
+      "code"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.17930",
+    "title": "How Inference Compute Shapes Frontier LLM Evaluation",
+    "authors": [
+      "Jessica McFadyen",
+      "Ole Jorgensen",
+      "Harry Coppock",
+      "Kevin Wei",
+      "Cozmin Ududec"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "34 pages, 4 figures",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 3,
+    "id": "2606.17978",
+    "title": "MoCo-AIS: A Contrastive Learning Framework for Similarity Computation of Vessel Trajectories",
+    "authors": [
+      "Ruixin Song",
+      "Md Mahbub Alam",
+      "Zahra Sadeghi",
+      "Amilcar Soares",
+      "Jos\u00e9 F. Rodrigues-Jr"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Under review at SIGSPATIAL&#39;26",
+    "matched_kw": [
+      "framework"
+    ]
+  },
+  {
+    "score": 2.5,
+    "id": "2606.15709",
+    "title": "AI-Driven Framework for Adaptive Water Network Management with Proof-of-Concept Implementation: Addressing Non-Revenue Water in Jordan",
+    "authors": [
+      "Mohammed Fasha",
+      "Nahel Al-Maayta",
+      "Bilal Sowan",
+      "Mohammad Athamneh",
+      "Husam Barham"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Multiagent Systems (cs.MA)",
+    "comments": "",
+    "matched_kw": [
+      "framework"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15029",
+    "title": "Metric Match: A Subset Selection Approach to Evaluating LLM Judge Reliability",
+    "authors": [
+      "Alyssa Unell",
+      "Natalie Dullerud",
+      "Naomi Boneh",
+      "Meena Jagadeesan",
+      "Tatsu Hashimoto"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15038",
+    "title": "Fusion is not one-size-fits-all: Cross-Modal Representation Alignment for Time-to-Event Modeling",
+    "authors": [
+      "Zhemin Zhang",
+      "Weijie Chen",
+      "David Le",
+      "Amara Tariq",
+      "Alex Wallace"
+    ],
+    "n_authors_total": 10,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "alignment"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15258",
+    "title": "Mask-Proof: An LLM-based Automated Data Curation Pipeline on Mathematical Proofs",
+    "authors": [
+      "Jierui Zhang",
+      "Siyuan Tan",
+      "Xinhang Li",
+      "Longzhuangzhi Lin",
+      "Dailin Li"
+    ],
+    "n_authors_total": 11,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15308",
+    "title": "Forced Deferral: Manipulating Routing Decisions in Multimodal LLM Cascades",
+    "authors": [
+      "Zhongye Liu",
+      "Yaopei Zeng",
+      "Yurui Chang",
+      "Lu Lin"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15447",
+    "title": "Hierarchical Modeling of ICD Codes in EHR Foundation Models",
+    "authors": [
+      "Megha Thukral",
+      "Dong Gyun Kang",
+      "Rudra Pratap Singh",
+      "Shruthi Kashinath Hiremath",
+      "Katrin H\u00e4nsel"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "code"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15474",
+    "title": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+    "authors": [
+      "Yitao Li"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Applications (stat.AP)",
+    "comments": "",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15753",
+    "title": "RoboPIN: Grounded Embodied Reasoning via Pinned Chain-of-Thought",
+    "authors": [
+      "Yaoting Huang",
+      "Yifu Yuan",
+      "Linqi Han",
+      "Chengwen Li",
+      "Shuoheng Zhang"
+    ],
+    "n_authors_total": 9,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.15831",
+    "title": "An Integrated System for Real-Time Student Assessment and Career Guidance Using Neural Networks in Computing Disciplines",
+    "authors": [
+      "Sakir Hossain Faruque",
+      "Md. Jubair Hossain",
+      "Sharun Akter Khushbu"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG); Neural and Evolutionary Computing (cs.NE",
+    "comments": "25 pages, 24 figures",
+    "matched_kw": []
+  },
+  {
+    "score": 2,
+    "id": "2606.16084",
+    "title": "Rhythm of the Deep: A Computational-Linguistic Test of Duality of Patterning in Sperm Whale Codas",
+    "authors": [
+      "Mudit Sinha",
+      "Sanika Chavan"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "22 pages, 2 figures, 4 tables. Preprint",
+    "matched_kw": []
+  },
+  {
+    "score": 2,
+    "id": "2606.16533",
+    "title": "Kairos: A Native World Model Stack for Physical AI",
+    "authors": [
+      "Kairos Team",
+      "Fei Wang",
+      "Shan You",
+      "Qiming Zhang",
+      "Tao Huang"
+    ],
+    "n_authors_total": 24,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computer Vision and Pattern Recognition (cs.CV)",
+    "comments": "",
+    "matched_kw": [
+      "rl"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.16721",
+    "title": "Medical world models: representing medical states, modelling clinical dynamics and guiding intervention policies",
+    "authors": [
+      "Ke Liu",
+      "Mengxuan Li",
+      "Yanyi Bao",
+      "Tianyun Zhang",
+      "Chong Chu"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "rl"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.16808",
+    "title": "Adaptive and Explicit safe: Triggering Latent Safety Awareness in Large Reasoning Models",
+    "authors": [
+      "Ke Miao",
+      "Jiaxin Li",
+      "Hongliang Chen",
+      "Yuke Hu",
+      "Zhan Qin"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.17269",
+    "title": "Skill-Constrained Model Predictive Control for Resilient Manufacturing Supply Chains",
+    "authors": [
+      "Carlos Eduardo Sanoja"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Systems and Control (eess.SY)",
+    "comments": "",
+    "matched_kw": [
+      "skill"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.17328",
+    "title": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+    "authors": [
+      "Xianxuan Long",
+      "Zhikai Chen",
+      "Shenglai Zeng",
+      "Shouren Wang",
+      "Kai Guo"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "memory"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.17368",
+    "title": "Distributed General-Purpose Agent Networks: Architecture, Key Mechanisms, and Prototypes",
+    "authors": [
+      "Shengli Zhang",
+      "Deen Ma",
+      "Zibin Lin",
+      "Taotao Wang"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Networking and Internet Architecture (cs.NI)",
+    "comments": "",
+    "matched_kw": [
+      "agent"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.17507",
+    "title": "LLM-as-Judge in Education: A Curriculum-Grounded Marking Pipeline",
+    "authors": [
+      "Xiwei Xu",
+      "Chen Wang",
+      "Jacky Jiang",
+      "Phil Yang",
+      "Qian Fu"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI) ; Software Engineering (cs.SE)",
+    "comments": "",
+    "matched_kw": [
+      "llm"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.17847",
+    "title": "WallZero: Mastering the Game of WallGo with Strategic Analysis",
+    "authors": [
+      "Hsing-Yu Chen",
+      "J\u00e9r\u00f4me Arjonilla",
+      "I-Chen Wu",
+      "Ti-Rong Wu"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "Accepted by the Computers and Games conference (CG 2026)",
+    "matched_kw": []
+  },
+  {
+    "score": 2,
+    "id": "2606.17888",
+    "title": "MathVis-Fine: Aligning Visual Supervision with Necessity via Progressive Dependency-Guided Training for Multimodal Mathematical Reasoning",
+    "authors": [
+      "Wanshi Xu",
+      "Haokun Zhao",
+      "Haidong Yuan",
+      "Songjun Cao",
+      "Long Ma"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "reasoning"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.17929",
+    "title": "PreAct: Computer-Using Agents that Get Faster on Repeated Tasks",
+    "authors": [
+      "Bojie Li"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "agent"
+    ]
+  },
+  {
+    "score": 2,
+    "id": "2606.17979",
+    "title": "STAR: SpatioTemporal Adaptive Reward Allocation for Text-to-Image RL Post-Training",
+    "authors": [
+      "Jinjie Shen",
+      "Wei Deng",
+      "Xian Hu",
+      "Daiguo Zhou",
+      "Jian Luan"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "",
+    "matched_kw": [
+      "rl"
+    ]
+  },
+  {
+    "score": 1.5,
+    "id": "2606.15503",
+    "title": "Synthetic Counteradaptation: A Principle of Human-AI Co-evolution",
+    "authors": [
+      "Ivar Frisch",
+      "Jackie Kay",
+      "Philip Moreira Tomei"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computers and Society (cs.CY); Multiagent Systems (cs.MA); Neural ",
+    "comments": "15 pages, 1 figure. Published in Antikythera (MIT Press), February 2025",
+    "matched_kw": []
+  },
+  {
+    "score": 1.5,
+    "id": "2606.15563",
+    "title": "Minimal Oversight: Uncertainty-Aware Governance for Delegated AI Systems",
+    "authors": [
+      "Carlos R. B. Azevedo"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Information Theory (cs.IT); Multiagent Systems (cs.MA)",
+    "comments": "Companion Python package: pip install minimal-oversight | Code: this https URL | 26 pages, 1 figure, 5 tables",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.15096",
+    "title": "VGPT-RSI for RH-Adjacent Formal Progress: Boundary Certificates, Verified Finite Lagarias Inequalities, and Explicit Failure Localization",
+    "authors": [
+      "Zhixin Hu",
+      "Tao Xu",
+      "Xiaodian Sun",
+      "Li Jin",
+      "Momiao Xiong"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "31 pages, 3 figures",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.15199",
+    "title": "CogGuard: Cognitive and Operational Profiling for Proactive Warning in Edge Intelligent Services",
+    "authors": [
+      "Zhi Yao",
+      "Weihao Chen",
+      "Zhiqing Tang",
+      "Hanshuai Cui",
+      "Qianli Ma"
+    ],
+    "n_authors_total": 7,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted to ICWS 2026",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.15497",
+    "title": "Towards End-to-End Automation of AI Research",
+    "authors": [
+      "Yutaro Yamada",
+      "Robert Tjarko Lange",
+      "Cong Lu",
+      "Chris Lu",
+      "Shengran Hu"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Published in Nature 651, 914-919 (2026)",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.15575",
+    "title": "Do we have the knowledge we need? Rethinking human-AI decision-making in corporations",
+    "authors": [
+      "Anne S. R. Marx",
+      "Ricardo M. Avelino",
+      "Torbj\u00f8rn Netland",
+      "Mennatallah El-Assady"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Human-Computer Interaction (cs.HC)",
+    "comments": "Proceedings of AutomationXP26 Workshop of the 2026 CHI Conference on Human Factors in Computing Systems, April 14, 2026, Barcelona, Spain. ACM, New Yo",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.15647",
+    "title": "Towards Next-Generation Healthcare: A Survey of Medical Embodied AI for Perception, Decision-Making, and Action",
+    "authors": [
+      "Cheng Zhang",
+      "Qing Cai",
+      "Xingzheng Wu",
+      "Xun Yang",
+      "Xiaojun Chang"
+    ],
+    "n_authors_total": 9,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computer Vision and Pattern Recognition (cs.CV); Robotics (cs.RO)",
+    "comments": "19 pages, 9 figures",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.15655",
+    "title": "Advanced Machine Learning and Deep Learning Techniques for Enhanced Cattle Identification and Detection: A Comprehensive Review",
+    "authors": [
+      "Fayazunnesa Chowdhury",
+      "Syed Md. Galib",
+      "Md Nasim Adnan",
+      "Md. Moradul Siddique",
+      "Md Robiul Karim"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Published in the journal of Annals of Emerging Technologies in Computing (AETiC), 34 pages, 5 Figures. The Article is available here: this http URL",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.15656",
+    "title": "Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs",
+    "authors": [
+      "Sahil Rajesh Dhayalkar"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "12 pages. Accepted at the ACL 2026 4th Workshop on Towards Knowledgeable Foundation Models ( this https URL )",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16330",
+    "title": "Phase-Aware Guidance Injection for Recurrent MAPPO in Assembly-Line Disruption Recovery",
+    "authors": [
+      "Xin Huang",
+      "Yongcai Wang",
+      "Fengyi Zhang",
+      "Zhikun Tao",
+      "Yunjun Han"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "6 pages, 4 figures, accepted by the 2026 IEEE International Conference on Automation Science and Engineering (CASE 2026)",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16415",
+    "title": "Posterior Twins: Distributional Behavioral Simulation for Enterprise Decisions",
+    "authors": [
+      "Ankit Das"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "13 pages, 2 figures",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16501",
+    "title": "Post-Hoc Merging is Not Enough: Many-Shot Model Merging with Loss-Gap Balancing",
+    "authors": [
+      "Kyungjin Im",
+      "Miru Kim",
+      "Chanin Eom",
+      "Minhae Kwon"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted to the 43rd International Conference on Machine Learning (ICML 2026)",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16541",
+    "title": "The Faithfulness Gap: Certifying Semantic Equivalence Between Natural-Language and Formal Mathematical Statements",
+    "authors": [
+      "Noor Islam S. Mohammad",
+      "Tamim Sheikh"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (cs.LG)",
+    "comments": "",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16687",
+    "title": "From Affect Prediction to Affect Forecasting: Evidence for Distinct Information Sources in Longitudinal Text",
+    "authors": [
+      "Sadia Noor",
+      "Seemab Latif",
+      "Raja Khurram Shahzad",
+      "Mehwish Fatima"
+    ],
+    "n_authors_total": 4,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16893",
+    "title": "Symbolic Informalization: Fluent, Productive, Multilingual",
+    "authors": [
+      "Aarne Ranta"
+    ],
+    "n_authors_total": 1,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Logic in Computer Science (cs.LO",
+    "comments": "",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16923",
+    "title": "MA-SBI: Misspecification-Aware Simulation-Based Inference via Side-Channel Guidance",
+    "authors": [
+      "Arunkumar V",
+      "Manoranjan Gandhudi",
+      "Gangadharan G. R.",
+      "Arun Prakash",
+      "S. Senthilkumar"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI) ; Machine Learning (stat.ML)",
+    "comments": "23 pages, 9 figures, 12 tables",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.16925",
+    "title": "RAID: Semantic Graph Diffusion for True Cold-Start and Cross-Lingual Forecasting",
+    "authors": [
+      "Arunkumar V",
+      "Manoranjan Gandhudi",
+      "Gangadharan G. R.",
+      "Arun Prakash",
+      "S. Senthilkumar"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "25 pages, 4 figures, 8 tables",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.17289",
+    "title": "Nothing from Something: Can a Language Model Discover 0?",
+    "authors": [
+      "Phoebe Zeng",
+      "Thomas L. Griffiths",
+      "Brenden M. Lake"
+    ],
+    "n_authors_total": 3,
+    "subjects": "Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL)",
+    "comments": "",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.17450",
+    "title": "A Machine-Learned Comorbidity Index",
+    "authors": [
+      "Suleman Baloch",
+      "Kishlay Jha",
+      "Alberto M. Segre",
+      "Philip M. Polgreen",
+      "Bijaya Adhikari"
+    ],
+    "n_authors_total": 5,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "Accepted at the 43rd International Conference on Machine Learning (ICML 2026), Seoul, South Korea. 35 pages",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.17727",
+    "title": "LongWebBench: Evaluating Structural and Functional Webpage Generation in Long-Horizon Settings",
+    "authors": [
+      "Yi Zhao",
+      "Zhen Yang",
+      "Mengpan Chen",
+      "Mingde Xu",
+      "Shanghui Gong"
+    ],
+    "n_authors_total": 8,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "49 pages, 38 figures",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.17882",
+    "title": "Structural Preservation and the Logical Expressiveness of Graph Neural Networks",
+    "authors": [
+      "Przemys\u0142aw Andrzej Wa\u0142\u0119ga",
+      "Bernardo Cuenca Grau"
+    ],
+    "n_authors_total": 2,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "20 pages",
+    "matched_kw": []
+  },
+  {
+    "score": 1,
+    "id": "2606.17945",
+    "title": "Small Initialization Matters for Large Language Models",
+    "authors": [
+      "Liangkai Hang",
+      "Junjie Yao",
+      "Zhiyu Li",
+      "Feiyu Xiong",
+      "Hongkang Yang"
+    ],
+    "n_authors_total": 6,
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "comments": "26 pages, 8 figures",
+    "matched_kw": []
+  }
+]

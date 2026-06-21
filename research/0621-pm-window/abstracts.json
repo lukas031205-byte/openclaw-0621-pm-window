@@ -1,0 +1,285 @@
+{
+  "2606.15591": {
+    "title": "Agentic Retrieval and Reinforcement Learned Equation Chains: A Controlled Generation Framework for Complex and Novel Physics Word Problems",
+    "authors": [
+      "Mittra, Tirthankar"
+    ],
+    "github_urls": [],
+    "abstract": "Generating high-quality Physics Word Problems (PWPs) that are novel, complex, and solvable remains a challenging and underexplored problem in educational content generation. Existing approaches, many adapted from Math Word Problem (MWP) generation, often produce ambiguous, unsolvable, or structurally simple questions with limited linguistic diversity. We introduce ARVRE (Agentic Retrieval Value Re",
+    "comments": ""
+  },
+  "2606.16307": {
+    "title": "State-Grounded Multi-Agent Synthetic Data Generation for Tool-Augmented LLMs",
+    "authors": [
+      "Khedar, Rahul",
+      "Eshita",
+      "Thondapu, Sneha Teja Sree Reddy",
+      "Malhotra, Mayank",
+      "Das, Arup",
+      "Chandra, Jitesh",
+      "Chuang, Yun-Shiuan",
+      "Kulkarni, Chaitanya",
+      "Menon, Arun",
+      "Pang, Linsey",
+      "Karn, Avinash",
+      "V, Mouli",
+      "Mehrotra, Prakhar"
+    ],
+    "github_urls": [],
+    "abstract": "Training tool-augmented LLM agents requires large corpora of multi-turn, tool-grounded conversational data that is expensive to annotate, privacy-constrained in production settings, and largely absent from public datasets. We present StateGen, a synthetic data generation platform that produces scored, reasoning-trace-rich training conversations by orchestrating a four-role LLM loop: a persona-cond",
+    "comments": "9 pages, 5 figures, 6 tables, 1 algorithm"
+  },
+  "2606.15107": {
+    "title": "Towards Verifiable Agentic Data Science: Solving Irregular TSQA Via Tool-Grounded Reasoning",
+    "authors": [
+      "Chen, Sanhorn",
+      "Chen, Xiaoyang",
+      "Liu, Boyu",
+      "Zhao, Roy"
+    ],
+    "github_urls": [
+      "https://github.com/SanhornC/IRTS-ToolBench"
+    ],
+    "abstract": "Time series data in real-world deployments is overwhelmingly irregular. Observations are asynchronous, missing values are informative rather than random, and sampling frequencies vary across sensors and operational windows. However, existing Time Series Question Answering (TSQA) benchmarks mostly assume regularly sampled inputs, leaving a fundamental gap in understanding how large language models ",
+    "comments": "15 pages"
+  },
+  "2606.15862": {
+    "title": "RetailBench: Benchmarking long horizon reasoning and coherent decision making of LLM agents in realistic retail environments",
+    "authors": [
+      "Zhang, Linghua",
+      "Wang, Jun",
+      "Wu, Jingtong",
+      "Zhang, Zhisong"
+    ],
+    "github_urls": [],
+    "abstract": "Large language model (LLM) agents have made rapid progress on short-horizon, well-scoped tasks, yet their ability to sustain coherent decisions in dynamic long-horizon environments remains uncertain. We introduce RetailBench, a data-grounded simulation benchmark for evaluating tool-using LLM agents in single-store supermarket operation. RetailBench models retail management as a partially observabl",
+    "comments": "This paper is my paper&#39;s second version [see arXiv:2603.16453v2 ]"
+  },
+  "2606.15874": {
+    "title": "LLM-as-Code Agentic Programming for Agent Harness",
+    "authors": [
+      "Qi, Junjia",
+      "Fu, Zichuan",
+      "Gao, Jingtong",
+      "Zhang, Wenlin",
+      "Yan, Hanyu",
+      "Wu, Xian",
+      "Zhao, Xiangyu"
+    ],
+    "github_urls": [],
+    "abstract": "Every major LLM agent framework gives the LLM the role of orchestrator; the model decides what to do next, when to call tools, and when to stop. We argue that token explosion, control-flow hallucination, and unreliable completion are not implementation bugs but architectural consequences of assigning the deterministic work of looping, branching, and sequencing to a probabilistic system. A better p",
+    "comments": "Accepted at the KDD 2026 Workshop on Agentic Software Engineering (AgenticSE)"
+  },
+  "2606.16613": {
+    "title": "CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies",
+    "authors": [
+      "Sugiura, Issa",
+      "Hattori, Daichi",
+      "Araragi, Kazuo",
+      "Ogawa, Keita",
+      "Onose, Shota",
+      "Makino, Taro",
+      "Usuki, Teppei",
+      "Ishida, Takashi"
+    ],
+    "github_urls": [],
+    "abstract": "As LLM agents become capable of increasingly long-horizon tasks, evaluating their performance in economic systems is becoming increasingly important. Unlike existing benchmarks that primarily evaluate a single agent interacting with a passive environment, economic systems are inherently multi-agent, requiring autonomous agents to communicate, negotiate, and transact while pursuing their own object",
+    "comments": "23 pages, 8 figures"
+  },
+  "2606.16987": {
+    "title": "Consensus-based Agentic Large Language Model Framework for Harmonized Tariff Schedule Code Classification",
+    "authors": [
+      "Nguyen, Truong Thanh Hung",
+      "Nguyen, Khanh Van Quynh",
+      "Cao, Hoang-Loc",
+      "Duong, Tri",
+      "Ho, Phuc",
+      "Pham, Van",
+      "Nguyen, Loc",
+      "Cao, Hung"
+    ],
+    "github_urls": [
+      "https://github.com/Analytics-Everywhere-Lab/hts"
+    ],
+    "abstract": "Accurate Harmonized Tariff Schedule (HTS) code classification is essential for customs clearance, duty assessment, trade statistics, and regulatory compliance in maritime logistics. However, exact HTS classification remains challenging because product descriptions are often short, incomplete, or ambiguous, while correct classification depends on hierarchical tariff structures, legal notes, and jur",
+    "comments": "Accepted at the 3rd International Conference of Resilience by Technology and Design (RTD 2026)"
+  },
+  "2606.15077": {
+    "title": "Risk-Aware LLM Agents for Geospatial Data Retrieval: Design and Preliminary Adversarial Evaluation",
+    "authors": [
+      "Gao, Kyle",
+      "Cumming, Joel",
+      "Li, Jonathan",
+      "Xu, Linlin",
+      "Clausi, David A."
+    ],
+    "github_urls": [],
+    "abstract": "We present an LLM-driven framework for retrieving remote sensing data from cloud-based geospatial catalogues using natural language queries. The system converts user intent into structured API calls, enabling efficient access to satellite imagery and environmental datasets. The architecture integrates three agents: Guardrail for safety and policy enforcement, General-QA for intent interpretation, ",
+    "comments": "Accepted for publication in the International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences (ISPRS Archives), ISPRS Congress 2026"
+  },
+  "2606.15508": {
+    "title": "ToolMenuBench: Benchmarking Tool-Menu Filtering Strategies for Reliable and Efficient LLM Agents",
+    "authors": [
+      "Babu, Rahul Suresh",
+      "Iyer, Laxmipriya Ganesh"
+    ],
+    "github_urls": [],
+    "abstract": "Tool-augmented large language model agents increasingly operate over large tool libraries, but existing evaluations often focus on whether a model can call a tool correctly rather than how the visible tool menu shapes reliability, efficiency, and safety-relevant risk exposure. We introduce ToolMenuBench, a benchmark for evaluating tool-menu construction in multi-step LLM agents. ToolMenuBench vari",
+    "comments": ""
+  },
+  "2606.16328": {
+    "title": "AdaSTORM: Scaling LLM Reasoning on Dynamic Graphs via Adaptive Spatio-Temporal Multi-Agent Collaboration",
+    "authors": [
+      "Hao, Bing",
+      "Wang, Ruijie",
+      "Qian, Haodong",
+      "Chu, Yunlong",
+      "Liu, Yuhang",
+      "Lin, Yumeng",
+      "Shao, Minglai",
+      "Li, Jianxin"
+    ],
+    "github_urls": [
+      "https://github.com/irisorchid107/AdaSTORM/"
+    ],
+    "abstract": "Large Language Models (LLMs) demonstrate remarkable potential in dynamic graph reasoning, but suffer from a scaling bottleneck: current models can only handle graphs with tens of nodes, constrained by exponential reasoning overhead and finite context windows. While multi-agent systems (MAS) offer collective reasoning and topology-aware orchestration, capabilities naturally suited for graph-structu",
+    "comments": ""
+  },
+  "2606.16478": {
+    "title": "Tensor-Coord: Algebraic Decomposition of Joint Plan Tensors for Conflict-Free Multi-Agent LLM Planning",
+    "authors": [
+      "Rastogi, Mudit"
+    ],
+    "github_urls": [],
+    "abstract": "Large language models (LLMs) remain limited in multi-agent planning because independently generated plans can create coordination failures such as spatial collisions, resource contention, and temporal deadlocks. We introduce Tensor-Coord, a multilinear algebra framework that represents the joint plan of N agents as a third-order tensor \\(T \\in R^{N \\times H \\times A}\\) over agents, timesteps, and ",
+    "comments": ""
+  },
+  "2606.16774": {
+    "title": "OpenClaw-Skill: Collective Skill Tree Search for Agentic Large Language Models",
+    "authors": [
+      "Lin, Tianyi",
+      "Sun, Chuanyu",
+      "Zhang, Jingyi",
+      "Wei, Changxu",
+      "Yao, Huanjin",
+      "Liu, Shunyu",
+      "Zhang, Xikun",
+      "Liu, Liu",
+      "Huang, Jiaxing"
+    ],
+    "github_urls": [],
+    "abstract": "Equipping Large Language Model (LLM) agents with effective skills is crucial for solving complex tasks in real-world systems like OpenClaw. In this work, we aim to develop a framework that automatically constructs such reusable skills to enhance LLMs in tool use, multi-step reasoning, and dynamic environment interaction. To this end, we propose Collective Skill Tree Search (CSTS), a novel tree-sea",
+    "comments": "13 pages, 2 figures"
+  },
+  "2606.16811": {
+    "title": "Scaling LLM Reasoning from Minimal Labels: A Semi-Supervised Framework with a Lightweight Verifier",
+    "authors": [
+      "Kato, Keizo",
+      "Chu, Chenhui",
+      "Murawaki, Yugo",
+      "Kurohashi, Sado"
+    ],
+    "github_urls": [],
+    "abstract": "For the development of Large language models (LLMs), recent approaches to generating pseudo intermediate reasoning have shown remarkable progress. But they typically rely on large numbers of correctly annotated answers to assess reasoning quality. This paper presents a semi-supervised framework that scales reasoning learning from minimal supervision, turning reasoning verification itself into a da",
+    "comments": "LREC 2026. Section 3.3 is updated"
+  },
+  "2606.15766": {
+    "title": "Rethinking Scaffolding in LLM Tutors: The Interactional Mismatch Between Benchmarks and Real-World Deployments",
+    "authors": [
+      "Neagu, Alexandra",
+      "Wong, Jeffrey T. H.",
+      "Messer, Marcus",
+      "Nelson, Rhodri",
+      "Johnson, Peter B."
+    ],
+    "github_urls": [],
+    "abstract": "A central pedagogical value evaluated in AI tutor benchmarks is scaffolding: guiding students through graduated steps toward a solution. Alignment and evaluation methods for embedding scaffolding behaviour into chatbots, however, rest on an implicit assumption: that students will take up the scaffolding and engage in the conversation. To examine whether this assumption holds, we introduce an evalu",
+    "comments": "Pluralistic Alignment Workshop @ ICML 2026, Seoul, South Korea"
+  },
+  "2606.15994": {
+    "title": "Agentic Framework for Deep Learning workload migration via In-Context Learning",
+    "authors": [
+      "Liang, Qiyue",
+      "Ingram, Steven",
+      "Vanica, George",
+      "Gavrilescu, Andi",
+      "Harrat, Newfel",
+      "Sipra, Hassan",
+      "Sankaran, Sethuraman"
+    ],
+    "github_urls": [
+      "https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/MaxCode"
+    ],
+    "abstract": "Translating deep learning models from PyTorch&#39;s flexible, object-oriented design to JAX&#39;s functional, stateless setup is usually a manual and error-prone task. Automated migration is challenging because Large Language Models (LLMs) struggle with strict and dynamic API alignment and are prone to mistakes for exacting operations. We propose a fully autonomous system that combines In-Context ",
+    "comments": ""
+  },
+  "2606.16364": {
+    "title": "Looking Is Not Picking: An Attention-Segment Account of Tool-Selection Failures in LLM Agents",
+    "authors": [
+      "Chen, Shiyang"
+    ],
+    "github_urls": [],
+    "abstract": "LLM agents mis-call tools, and the natural guess is that the model failed to see the right tool in a crowded harness. We show the opposite through a lens concurrent work sets aside -- the model&#39;s attention to labeled tool-definition segments. On real BFCL failures, by per-candidate attention argmax the model attends most to the correct tool 80% of the time (vs. 21% chance), and the gold is the",
+    "comments": "13 pages, 1 figure, 15 tables"
+  },
+  "2606.16558": {
+    "title": "ROSA-RL: Uncertainty-Aware Roundabout Optimized Speed Advisory with Reinforcement Learning",
+    "authors": [
+      "Schlamp, Anna-Lena",
+      "Gerner, Jeremias",
+      "Bogenberger, Klaus",
+      "Huber, Werner",
+      "Schmidtner, Stefanie"
+    ],
+    "github_urls": [
+      "http://github.com/urbanAIthi/ROSA-RL"
+    ],
+    "abstract": "Roundabouts challenge automated driving in mixed traffic, as heterogeneous and non-deterministic human behavior, unknown driving intentions, and high interaction complexity create uncertainty about whether the conflict zone will be blocked or available at the moment of entry. We present ROSA-RL -- uncertainty-aware Roundabout Optimized Speed Advisory with Reinforcement Learning. It enables safe an",
+    "comments": "8 pages, 2 figures, 2 tables. Copyright 2026 IEEE. This is the accepted manuscript for 2026 IEEE International Conference on Intelligent Transportation Systems (ITSC), not the final published version"
+  },
+  "2606.16769": {
+    "title": "Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents",
+    "authors": [
+      "Zhang, Tianyi",
+      "Qi, Zhonghao"
+    ],
+    "github_urls": [],
+    "abstract": "Agent skills are commonly distributed as this http URL files: human-readable procedural documents that describe workflows, tools, resources, and domain conventions. While convenient for inspection and reuse, this design requires the same reusable procedure to be repeatedly injected into the runtime context. We propose Skill-to-LoRA(S2L), a behavior-centric skill representation that replaces runtim",
+    "comments": "Preprint. 10 pages, 4 figures"
+  },
+  "2606.17459": {
+    "title": "Can LLMs Be CEOs? Benchmarking Strategic Resource Reallocation with Multi-Role Agent Simulation",
+    "authors": [
+      "Dai, Yuyang",
+      "Peng, Xueqing",
+      "Qian, Lingfei",
+      "Xie, Zhuohan"
+    ],
+    "github_urls": [],
+    "abstract": "Evaluating the decision-making capabilities of large language models (LLMs) is a growing research priority, yet existing benchmarks focus on isolated cognitive tasks such as reasoning, knowledge retrieval, and economic rationality in stylized settings. These evaluations overlook the defining challenge of real executive decision-making: integrating conflicting recommendations from specialized stake",
+    "comments": "13 pages"
+  },
+  "2606.15231": {
+    "title": "Visual-Seeker: Towards Visual-Native Multimodal Agentic Search via Active Visual Reasoning",
+    "authors": [
+      "Zhang, Zhengbo",
+      "Miao, Changtao",
+      "Su, Jinbo",
+      "Zhou, Zhaowen",
+      "Zhang, Chunxia",
+      "Wang, Xukai",
+      "Liu, Ruiqi",
+      "Zheng, Kaiyuan",
+      "Cai, Jiansheng",
+      "Zhang, Bo",
+      "Li, Zhe",
+      "Xiang, Shiming",
+      "Yan, Ying"
+    ],
+    "github_urls": [
+      "https://github.com/ZhengboZhang/Visual-Seeker"
+    ],
+    "abstract": "Multimodal large language models (MLLMs) have demonstrated impressive capabilities in many visual tasks, but they often struggle with factual grounding when confronted with complex, open-world scenarios. While recent multimodal deep search agents attempt to address this issue by utilizing external tools, the visual-native search paradigm remains underexplored. Existing methods primarily rely on si",
+    "comments": ""
+  }
+}
